@@ -7,6 +7,8 @@
     "dev": "node --watch-path=./server --watch-path=./custom server/server.js",
     "start": "node server/server.js --production",
     "test": "node --test tests/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage tests/*.test.js",
+    "metrics:benchmark": "node scripts/measure_metrics.js",
     "migrate": "knex migrate:latest",
     "migrate:make": "knex migrate:make",
     "docs:build": "cd docs/api && node generate && cd ../.."
